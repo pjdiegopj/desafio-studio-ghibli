@@ -27,7 +27,7 @@ export default function Home() {
         );
 
         setFilms(ordenados);
-      } catch (err) {
+            } catch {
         setError("Não foi possível carregar os filmes.");
       } finally {
         setLoading(false);

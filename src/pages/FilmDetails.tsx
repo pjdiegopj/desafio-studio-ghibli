@@ -21,7 +21,7 @@ export default function FilmDetails() {
 
         const data: Film = await response.json();
         setFilm(data);
-      } catch (err) {
+            } catch {
         setError("Não foi possível carregar os detalhes do filme.");
       } finally {
         setLoading(false);
