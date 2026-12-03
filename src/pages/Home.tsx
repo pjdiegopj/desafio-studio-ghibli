@@ -68,7 +68,7 @@ export default function Home() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 -top-40 -z-10 flex justify-center blur-3xl"
       >
-        <div className="h-80 w-[42rem] rounded-full bg-gradient-to-tr from-sky-500/20 via-emerald-500/10 to-transparent" />
+        <div className="h-80 w-[42rem] rounded-full" />
       </div>
 
       <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
