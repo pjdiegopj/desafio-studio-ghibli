@@ -60,46 +60,66 @@ export default function FilmDetails() {
         <span aria-hidden="true">←</span> Voltar
       </Link>
 
-      <article className="overflow-hidden rounded-2xl bg-slate-800 shadow-2xl">
-        <img
-          src={film.movie_banner}
-          alt={film.title}
-          className="h-56 w-full object-cover sm:h-80 md:h-96"
-        />
+      <article className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/80 shadow-2xl">
+        <div className="relative">
+          <img
+            src={film.movie_banner}
+            alt={film.title}
+            className="h-56 w-full object-cover sm:h-80 md:h-96"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent" />
+        </div>
 
         <div className="p-6 sm:p-8">
-          <h1 className="mb-4 text-3xl font-bold sm:text-4xl">{film.title}</h1>
+          <h1 className="mb-6 bg-gradient-to-r from-slate-100 via-sky-100 to-emerald-200 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl">
+            {film.title}
+          </h1>
 
-          <p className="mb-8 leading-relaxed text-slate-300">
-            {film.description}
-          </p>
+          <section
+            aria-labelledby="sinopse-heading"
+            className="mb-8 rounded-xl border border-slate-800 bg-slate-950/60 p-5 sm:p-6"
+          >
+            <h2
+              id="sinopse-heading"
+              className="mb-2 text-xs font-semibold uppercase tracking-wider text-sky-400"
+            >
+              Sinopse
+            </h2>
+            <p className="text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-8">
+              {film.description}
+            </p>
+          </section>
 
           <dl className="grid gap-4 sm:grid-cols-2">
-            <div className="rounded-xl bg-slate-900 p-4">
-              <dt className="text-sm uppercase tracking-wide text-slate-400">
+            <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 Diretor
               </dt>
-              <dd className="mt-1 text-lg font-semibold">{film.director}</dd>
+              <dd className="mt-1 text-lg font-semibold text-slate-100">
+                {film.director}
+              </dd>
             </div>
 
-            <div className="rounded-xl bg-slate-900 p-4">
-              <dt className="text-sm uppercase tracking-wide text-slate-400">
+            <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 Produtor
               </dt>
-              <dd className="mt-1 text-lg font-semibold">{film.producer}</dd>
+              <dd className="mt-1 text-lg font-semibold text-slate-100">
+                {film.producer}
+              </dd>
             </div>
 
-            <div className="rounded-xl bg-slate-900 p-4">
-              <dt className="text-sm uppercase tracking-wide text-slate-400">
+            <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 Ano de lançamento
               </dt>
-              <dd className="mt-1 text-lg font-semibold">
+              <dd className="mt-1 text-lg font-semibold text-slate-100">
                 {film.release_date}
               </dd>
             </div>
 
-            <div className="rounded-xl bg-slate-900 p-4">
-              <dt className="text-sm uppercase tracking-wide text-slate-400">
+            <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+              <dt className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                 Rotten Tomatoes
               </dt>
               <dd className="mt-1 text-lg font-semibold text-emerald-400">
