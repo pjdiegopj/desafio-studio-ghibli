@@ -73,14 +73,11 @@ export default function Home() {
 
       <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <header className="mb-12 text-center">
-          <span className="mb-4 inline-flex items-center rounded-full border border-sky-500/20 bg-sky-500/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-sky-300">
-            Catálogo Studio Ghibli
-          </span>
           <h1 className="bg-gradient-to-r from-slate-100 via-sky-100 to-emerald-200 bg-clip-text text-4xl font-extrabold tracking-tight text-transparent sm:text-5xl">
             Filmes do Studio Ghibli
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-base text-slate-400 sm:text-lg">
-            Explore os clássicos do estúdio em ordem alfabética e clique em um
+            Explore os clássicos do estúdio e clique em um
             filme para ver seus detalhes.
           </p>
         </header>
